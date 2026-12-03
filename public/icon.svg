@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#390D18" />
+      <stop offset="65%" stop-color="#100B0E" />
+      <stop offset="100%" stop-color="#080607" />
+    </radialGradient>
+    <linearGradient id="crimson" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF173D" />
+      <stop offset="100%" stop-color="#650D20" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bgGlow)" />
+  <rect x="20" y="20" width="472" height="472" rx="82" fill="none" stroke="#650D20" stroke-width="4" />
+  <g transform="translate(96, 118)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M160 56 C125 28 65 24 22 40 L22 232 C65 216 125 220 160 248 C195 220 255 216 298 232 L298 40 C255 24 195 28 160 56 Z" fill="#100B0E" stroke="#F5EFF1" stroke-width="14" />
+    <path d="M160 56 L160 248" stroke="#E5092D" stroke-width="12" />
+    <path d="M54 84 C84 76 116 80 134 94" stroke="#A89DA2" stroke-width="10" />
+    <path d="M54 126 C84 118 116 122 134 136" stroke="#A89DA2" stroke-width="10" />
+    <path d="M54 168 C84 160 116 164 134 178" stroke="#A89DA2" stroke-width="10" />
+    <path d="M266 84 C236 76 204 80 186 94" stroke="url(#crimson)" stroke-width="10" />
+    <path d="M266 126 C236 118 204 122 186 136" stroke="url(#crimson)" stroke-width="10" />
+    <path d="M266 168 C236 160 204 164 186 178" stroke="url(#crimson)" stroke-width="10" />
+  </g>
+</svg>

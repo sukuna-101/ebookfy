@@ -1,0 +1,8 @@
+{
+  "name": "Ebookfy",
+  "description": "Sua biblioteca. Seus arquivos. Seu dispositivo. Sua privacidade. Biblioteca digital pessoal e leitor universal offline-first com estética Dark Gothic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
